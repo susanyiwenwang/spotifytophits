@@ -20,7 +20,7 @@ The [secondary data set](https://www.kaggle.com/datasets/pieca111/music-artists-
 - Data wrangling procedures were done to prepare the data sets.
 - Prepared data sets were merged.
   
-## Analyses
+## Analyses on Jupyter
 - Exploratory visual analysis
 - Geospatial analysis
 - Regression analysis
